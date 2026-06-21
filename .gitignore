@@ -1,0 +1,26 @@
+# Node / Python / general
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Build artifacts
+dist/
+build/
+
+# Logs
+*.log
+
+# Claude / agent transient files
+.claude/scheduled_tasks.json
+.claude/worktrees/
